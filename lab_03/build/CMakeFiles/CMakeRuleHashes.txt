@@ -1,0 +1,26 @@
+# Hashes of file build rules.
+5dc7700fef2987a3eb36830304682b20 /home/tim/vulkan-starter-app/lab_03/shaders/shader.frag.spv
+93bf604fa6f920157eb338a3992784b1 /home/tim/vulkan-starter-app/lab_03/shaders/shader.vert.spv
+5aa1953a2908996c0745109a8d3f96d9 /home/tim/vulkan-starter-app/lab_03/shaders/unlit.frag.spv
+c7648a09020fab92acf44aa5a83fcbf1 /home/tim/vulkan-starter-app/lab_03/shaders/unlit.vert.spv
+20eee7ad1d161b6b209a9a40e8d031ff CMakeFiles/shaders
+1d63a8e01fd7a9e42272282c4634310f _deps/glfw-build/CMakeFiles/uninstall
+9cc93be536a530352c3b5f8b1ecbe84e _deps/glfw-build/src/CMakeFiles/update_mappings
+7f1b6467d90ba1b2a9dc3b4e1bb97877 _deps/glfw-build/src/fractional-scale-v1-client-protocol-code.h
+c9ec5901c68206b5c4ebb905af09a01f _deps/glfw-build/src/fractional-scale-v1-client-protocol.h
+a511d0f5e468725f63a7e35ad123c11c _deps/glfw-build/src/idle-inhibit-unstable-v1-client-protocol-code.h
+18a8e82961787d94a7a55368634ab47a _deps/glfw-build/src/idle-inhibit-unstable-v1-client-protocol.h
+e4c4be9db1942793e1ed72198561b3fc _deps/glfw-build/src/pointer-constraints-unstable-v1-client-protocol-code.h
+03e00a322bcfc0d8f24bf31045e28b8c _deps/glfw-build/src/pointer-constraints-unstable-v1-client-protocol.h
+7e62057764b537dd9a779fbfa479c768 _deps/glfw-build/src/relative-pointer-unstable-v1-client-protocol-code.h
+2f0c9f07f0a0e746343132902ad713f8 _deps/glfw-build/src/relative-pointer-unstable-v1-client-protocol.h
+01baa0e8d7203d609a0211214607a709 _deps/glfw-build/src/viewporter-client-protocol-code.h
+cedac76ab67cb5f526781a5eb360b4ad _deps/glfw-build/src/viewporter-client-protocol.h
+d3821fe9bf2ccd4c0a24b5de534c90e4 _deps/glfw-build/src/wayland-client-protocol-code.h
+279159e67648ec6c89dffd2ec0f56d78 _deps/glfw-build/src/wayland-client-protocol.h
+641d4dbfde60f7b3f7d11424952e4372 _deps/glfw-build/src/xdg-activation-v1-client-protocol-code.h
+96e4a16bb02708c73bb5120d9839dccd _deps/glfw-build/src/xdg-activation-v1-client-protocol.h
+6a625ddbdbee23469c7142f7afefdf1c _deps/glfw-build/src/xdg-decoration-unstable-v1-client-protocol-code.h
+23896a83f48dd6b7a5b24ac3266794c9 _deps/glfw-build/src/xdg-decoration-unstable-v1-client-protocol.h
+ccb473da813004365062fd416edfa256 _deps/glfw-build/src/xdg-shell-client-protocol-code.h
+4a5e3c0db21001f16ca59847f7add56d _deps/glfw-build/src/xdg-shell-client-protocol.h

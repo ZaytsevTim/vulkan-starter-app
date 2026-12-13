@@ -1,0 +1,14 @@
+# Target labels
+ vk-bootstrap-populate
+# Source files and their labels
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate-complete.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-build.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-configure.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-download.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-install.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-mkdir.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-patch.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-test.rule
+/home/tim/vulkan-starter-app/lab_02/build/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/vk-bootstrap-populate-update.rule

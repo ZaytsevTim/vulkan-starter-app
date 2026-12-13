@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test.rule
+/home/tim/vulkan-starter-app/lab_03/build/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update.rule
